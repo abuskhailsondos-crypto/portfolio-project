@@ -11,10 +11,9 @@
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="My Android Portfolio"
-        android:textSize="28sp"
+        android:text="Sondos Android Portfolio"
+        android:textSize="24sp"
         android:textStyle="bold" />
-
     <Button
         android:id="@+id/btnAbout"
         android:layout_width="wrap_content"
