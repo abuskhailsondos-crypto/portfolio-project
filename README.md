@@ -11,3 +11,5 @@ I made it with Java in Android Studio to practice Git and GitHub.
 
 ## Made by
 Sondos Abu Skhail 
+
+Version: 1.0
