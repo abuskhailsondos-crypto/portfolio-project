@@ -21,4 +21,12 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:text="About Me" />
+      <TextView
+          android:id="@+id/tvFooter"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="40dp"
+          android:text="This is an Update for Sondos App"
+          android:textSize="12sp" />
+
 </LinearLayout>
