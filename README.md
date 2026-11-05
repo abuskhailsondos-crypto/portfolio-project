@@ -13,3 +13,7 @@ I made it with Java in Android Studio to practice Git and GitHub.
 Sondos Abu Skhail 
 
 Version: 1.0
+
+## Tools
+- Android Studio
+- Git and GitHub
